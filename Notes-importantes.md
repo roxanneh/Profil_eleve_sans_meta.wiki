@@ -1,2 +1,3 @@
-Les queries intégrés dans les fichiers JRXML sont, pour la plus part, très général. Il y a, par contre, quelques exceptions. Par exemple, le query d'assiduités élémentaire est très spécifique aux écoles et aux horaires des écoles du CSCFN. S'il vous plais prendre le temps de bien lire les queries dans les rapports et de les modifier pour vos besoins. 
+Les queries intégrés dans les fichiers JRXML sont, pour la plus part, très général. Il y a, par contre, quelques exceptions. Par exemple, le query d'assiduités élémentaire est très spécifique aux écoles et aux horaires des écoles du CSCFN. S'il vous plais prendre le temps de bien lire les queries dans les rapports et de les modifier pour vos besoins.  
+
 **Si vous faites des changements aux queries, s'il vous plais nous contacter avant de les intégrer dans le projet d'origine, ou bien de créer une branche du projet d'origine et de travailler à partir de cette branche.**
