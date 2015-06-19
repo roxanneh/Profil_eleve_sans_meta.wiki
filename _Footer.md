@@ -1,0 +1,1 @@
+[Instructions au sujet du Exclude file](https://help.github.com/articles/ignoring-files/#explicit-repository-excludes)
