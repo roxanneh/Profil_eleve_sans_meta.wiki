@@ -12,4 +12,4 @@ Entrez la commande si-dessous:
 
 `> git clone https://github.com/roxanneh/Profil_eleve_sans_meta.git`    
 
-Votre repository local est maintenant créé et vous en aurez accès du GitHub GUI. Les changements que vous fesez peut être partagé avec vos collègues et vous pourrez bénéficier de leurs changements aussi. Noubliez surtout pas de [https://github.com/roxanneh/Profil_eleve_sans_meta/wiki/Configurer-le-Exclude-file](Configurer le fichier Exclude).
+Votre repository local est maintenant créé et vous en aurez accès du GitHub GUI. Les changements que vous fesez peut être partagé avec vos collègues et vous pourrez bénéficier de leurs changements aussi. Noubliez surtout pas de [Configurer le fichier Exclude](https://github.com/roxanneh/Profil_eleve_sans_meta/wiki/Configurer-le-Exclude-file).
