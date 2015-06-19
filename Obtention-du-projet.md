@@ -1,6 +1,7 @@
 Pour obtenir une copie du projet, il y a plusieurs moyens de le faire. En voici deux.  
-###Download ZIP - _Version standalone du projet_  
-![zip](http://s10.postimg.org/yf1tch3zp/zip.png) 
+###Download ZIP - _Version standalone du projet_     
+![zip](http://s10.postimg.org/yf1tch3zp/zip.png)       
+
 Choisissez cette option si vous ne désirez pas de travailler avec GitHUB pour l'instant (il est possible de changer d'idée plus tard). Ceci téléchargera un fichier ZIP sur votre poste local que vous pourriez extraire. 
 
 ###Clone in Desktop (avec le Shell) - _Version partagé du projet_
