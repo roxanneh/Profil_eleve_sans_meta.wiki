@@ -5,4 +5,3 @@
 /JasperSoftWorkspace/MyReports/.project`
 </p>
 <p>Finalement, si vous avez encore un fichier ".project" qui cherche à se synchroniser vers le projet, simplement rejetez ce changement dans le GUI GitHUB.</p>
-[test](https://help.github.com/articles/ignoring-files/#explicit-repository-excludes)
