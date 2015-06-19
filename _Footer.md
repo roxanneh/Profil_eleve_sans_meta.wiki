@@ -1,1 +1,1 @@
-https://help.github.com/articles/ignoring-files/#explicit-repository-excludes
+[cette page](https://help.github.com/articles/ignoring-files/#explicit-repository-excludes)
