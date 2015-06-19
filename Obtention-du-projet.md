@@ -8,6 +8,7 @@ Choisissez cette option si vous ne désirez pas de travailler avec GitHUB pour l
 ![clone](http://s16.postimg.org/djk13yde9/clone.png)  
 ![shell](http://s9.postimg.org/uq0qdq0zf/shell.png)  
 Télécharge le client GitHub pour obtenir le Git Shell. Ouvrez le et naviguez au dossier que vous aimerez entreposer le projet. 
-Entrez la commande si-dessous:
+Entrez la commande si-dessous:  
+
 `> git clone https://github.com/roxanneh/Profil_eleve_sans_meta.git`  
 Votre repository local est maintenant créé et vous en aurez accès du GitHub GUI. Les changements que vous fesez peut être partagé avec vos collègues et vous pourrez bénéficier de leurs changements aussi. Noubliez surtout pas de [https://github.com/roxanneh/Profil_eleve_sans_meta/wiki/Configurer-le-Exclude-file](Configurer le fichier Exclude).
