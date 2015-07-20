@@ -9,4 +9,4 @@ Suivant est la liste des changements que vous devriez faire afin que le rapport 
 
 
 
->À noter que les paths doivent inclure un escape character ('\') pour chaque backslash que vous avez dans votre path. Par example `\\serveurTest\Images\logos` deviendra `\\\\serveurTest\\Images\\logos`. À votre discretion,  vous pouvez optez d'utiliser des forward slashs au lieu. `//sreveurTest/Images/logos`
+>À noter que les paths doivent inclure un escape character ('\') pour chaque backslash que vous avez dans votre path. Par example `\\serveurTest\Images\logos` deviendra `\\\\serveurTest\\Images\\logos`. À votre discretion,  vous pouvez optez d'utiliser des forward slashs au lieu `//sreveurTest/Images/logos`.
