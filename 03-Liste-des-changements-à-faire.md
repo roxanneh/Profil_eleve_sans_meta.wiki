@@ -8,6 +8,6 @@ Suivant est la liste des changements que vous devriez faire afin que le rapport 
 
 
 À noter que les paths doivent inclure un escape character pour chaque slash ou backslash que vous avez dans votre path. Par example  
-`\\serveurTest\Images\logos`
+`\\serveurTest\Images\logos`  
 deviendra  
 `\\\\serveurTest\\Images\\logos`
