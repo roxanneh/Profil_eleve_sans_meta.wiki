@@ -7,7 +7,7 @@ Suivant est la liste des changements que vous devriez faire afin que le rapport 
     * **Pour le modifier:** selectionnez l'image en haut à droite sur la page du rapport principal. Dans les `Propriétés`, naviguez vers l'onglet `Image` et changez l'`Expression` qui s'y trouve.
 
 
-À noter que les paths doivent inclure un escape character pour chaque slash ou backslash que vous avez dans votre path. Par example
+À noter que les paths doivent inclure un escape character pour chaque slash ou backslash que vous avez dans votre path. Par example  
 `\\serveurTest\Images\logos`
-deviendra
+deviendra  
 `\\\\serveurTest\\Images\\logos`
