@@ -4,4 +4,4 @@ Suivant est la liste des changements que vous devriez faire afin que le rapport 
     * **Pour le modifier:** selectionnez l'image en haut à gauche sur la page du rapport principal. Dans les `Propriétés`, naviguez vers l'onglet `Image` et changez l'`Expression` qui s'y trouve. 
 
 * Le path pour les photos des élèves
-    * **Pour le modifier:* selectionnez l'image en haut à droite sur la page du rapport principal. Dans les `Propriétés`, naviguez vers l'onglet `Image` et changez l'`Expression` qui s'y trouve.
+    * **Pour le modifier:** selectionnez l'image en haut à droite sur la page du rapport principal. Dans les `Propriétés`, naviguez vers l'onglet `Image` et changez l'`Expression` qui s'y trouve.
